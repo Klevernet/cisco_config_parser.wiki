@@ -1,4 +1,4 @@
-# Welcome to the cisco_config_parser wiki!
+# cisco config parser wiki
 
 with this library you will be able to parse Cisco running-configuration file. 
 
